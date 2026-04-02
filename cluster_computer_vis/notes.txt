@@ -1,0 +1,6 @@
+models:
+
+yolov8
+efficientNet_B0
+Res_net50
+Mobile_netv2

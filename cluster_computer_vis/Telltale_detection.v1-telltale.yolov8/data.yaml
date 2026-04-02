@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 29
+names: ['ABS', 'BatteryWarning', 'CriticalWarning', 'EngineWarning', 'HandBrakeWarning', 'LowFuel', 'OilPressureLow', 'PowerSteeringWarning','','TemperatureWarning', 'TractionControl', 'TyrePressureLow','evsystemwarning','automatic gearbox warning','Automatic-Windscreen-Wiping','Eco-Mode-Indicator-','Forward-Collision-Warning','fuel-filter-warning','glow-plug-warning','High-Voltage-Battery-Warning','Lane-departure-warning','suspension-dampers-warning','Driver-Attention-assist','ACC-1','EV-Battery-Temperature-Warning','Blind-Spot-Monitoring-Warning','Brake-Pad-Wear-Warning','Electronic-Parking-Brake','ACC-2']
+
+roboflow:
+  workspace: mugunthan-j-ligku
+  project: telltale_detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mugunthan-j-ligku/telltale_detection/dataset/1
